@@ -1,0 +1,9 @@
+{
+  "name": "@trillboards/proof-of-play-verifier",
+  "version": "1.0.0",
+  "description": "Standalone Ed25519 proof-of-play verification",
+  "main": "verify.js",
+  "keywords": ["dooh", "proof-of-play", "ed25519", "verification", "digital-signage"],
+  "author": "Trillboards <developers@trillboards.com>",
+  "license": "MIT"
+}
