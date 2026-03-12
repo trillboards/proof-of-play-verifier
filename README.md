@@ -75,6 +75,14 @@ Signature: ed25519={64-byte-hex-signature}
 Algorithm: Ed25519
 ```
 
+## Related
+
+- [API Documentation](https://api.trillboards.com/docs/proof-of-play)
+- [DOOH Agent Example](https://github.com/trillboards/dooh-agent-example) -- build a DOOH advertising agent with MCP or REST
+- [MCP Server (Streamable HTTP)](https://api.trillboards.com/mcp/)
+- [Smithery Listing](https://smithery.ai/servers/trillboards/dooh-advertising)
+- [NPM SDK](https://www.npmjs.com/package/@trillboards/ads-sdk)
+
 ## License
 
 MIT
